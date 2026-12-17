@@ -10,7 +10,8 @@ public class TestCar {
         Car car = new Car();
 
         car.setRegistrationNumber("XYZ789");
-        assertEquals("XYZ789", car.getRegistrationNumber());
+        assertEquals("xyz789", car.getRegistrationNumber());
+        // Jag tänkar att skapa en ny test
     }
 
 }
