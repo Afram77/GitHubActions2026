@@ -14,4 +14,13 @@ public class TestCar {
         //Hello World
     }
 
+    @Test
+    public void registrationNumberHasSixCharacters() {
+        Car car = new Car();
+
+        car.setRegistrationNumber("XYZ789");
+
+        assertEquals(6, car.getRegistrationNumber().length());
+    }
+
 }
